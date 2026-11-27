@@ -22,13 +22,13 @@
 
 本地优先、离线可用的 Windows 工作记录与日报助手：工作时段内定时截屏，交给用户自己配置的视觉模型识别成结构化工作活动，排成可编辑的时间轴，再生成日报与周报初稿。
 
-- **三进程严格隔离**：渲染进程不接触 Node / Electron API，preload 只暴露白名单桥面，主进程承载 SQLite、截屏与 AI；46 个 IPC 频道按功能域收口，三端共享同一套 TypeScript 契约
+- **三进程严格隔离**：渲染进程不接触 Node / Electron API，preload 只暴露白名单桥面，主进程承载 SQLite、截屏与 AI；三端共享同一套 TypeScript 契约
 - **Local-first & Privacy-first**：业务数据只存在本机 SQLite；截图走「采集 → 临时文件 → 分析 → 立即删除」，默认不落盘
 - **AI 输出可校验**：OpenAI / Claude / Gemini / 自定义兼容端点四种 Provider 统一抽象，模型输出一律过 zod schema，校验失败回灌重试，不做正则解析
 - **纯函数承载规则**：截图门控、活动聚合、排班判定、薪资计算全部抽成无副作用纯函数，Vitest 用例可在数秒内跑完，无需启动 Electron
 - **可交付的工程链路**：Drizzle 版本化迁移、electron-builder 打包、Cloudflare R2 + 国内镜像双源更新，备份导入带完整性校验与回滚副本
 
-产品还包括番茄钟、每日打卡、待办与周计划、时薪统计和三个桌面小组件。
+产品包括番茄钟、每日打卡、待办与周计划、时薪统计和桌面小组件。
 
 **Windows 客户端已发布** · [产品官网与下载](https://brewday.yichend.top)
 
