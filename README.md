@@ -2,7 +2,7 @@
 
 <img src="./TaroPie.jpg" alt="TaroPie" />
 
-**Yichend** · 前端 / 全栈开发：主要用 TypeScript、React 与 Vue 构建跨端与桌面应用。随缘开新坑，猫师傅负责捉虫。
+**Yichend** · 前端 / 全栈开发：主要用 TypeScript、React 与 Vue 构建网页、跨端与桌面应用。随缘开新坑，仓库有点乱，猫师傅负责捉虫。
 
 [Yichend の Blog](https://blog.yichend.top/) · 技术笔记与折腾记录 看心情更新
 
